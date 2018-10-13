@@ -2,7 +2,6 @@ In the Startup.cs file of you bot, replace MemoryStorage by the FileSystemStorag
 The FileSystemStorage instance by default creates folder 'FileSystemStorage' in your's bot application directory. Bot state data will be stored to that folder. Also, you can pass your own data directory location to the constructor.
 
 Example:
-`
  ...
 	IStorage dataStore = CreateStorage(botConfig);
 
@@ -28,4 +27,3 @@ private IStorage CreateStorage(BotConfiguration botConfig)
 		return new FileSystemStorage();
 	}
 }
-`
