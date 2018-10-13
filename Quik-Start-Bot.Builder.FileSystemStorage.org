@@ -3,6 +3,7 @@ The FileSystemStorage instance by default creates folder 'FileSystemStorage' in 
 
 Example:
 #+BEGIN_EXAMPLE
+...
 	IStorage dataStore = CreateStorage(botConfig);
 
 	var conversationState = new ConversationState(dataStore);
@@ -11,8 +12,6 @@ Example:
 	var userState = new UserState(dataStore);
 	options.State.Add(userState);
 });
-
-
 
 private IStorage CreateStorage(BotConfiguration botConfig)
 {
