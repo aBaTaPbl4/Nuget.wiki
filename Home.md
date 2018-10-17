@@ -1,1 +1,1 @@
-Welcome to the Nuget wiki!
+See the quick start page
